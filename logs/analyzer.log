@@ -1,0 +1,925 @@
+2026-01-15 15:57:28,835 - DEBUG - Using proactor: IocpProactor
+2026-01-15 15:57:57,251 - INFO - Starting analysis of 1067 files
+2026-01-15 15:57:57,252 - INFO - Created 22 batches
+2026-01-15 15:57:57,252 - ERROR - Trop de fichiers (1067): nécessiterait 22 appels API. Veuillez réduire la taille ou augmenter le batch size.
+2026-01-15 15:58:58,358 - DEBUG - Using proactor: IocpProactor
+2026-01-15 15:59:06,740 - INFO - Starting analysis of 121 files
+2026-01-15 15:59:06,741 - INFO - Created 3 batches
+2026-01-15 15:59:06,741 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 15:59:06,742 - DEBUG - Sending prompt to API (2057 chars)
+2026-01-15 15:59:06,742 - INFO - Calling API with model glm-4-flash
+2026-01-15 15:59:06,743 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:06,779 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:06,782 - DEBUG - connect_tcp.started host='open.bigmodel.cn' port=443 local_address=None timeout=8.0 socket_options=None
+2026-01-15 15:59:07,358 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018A963D9E80>
+2026-01-15 15:59:07,359 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000018A960E7AD0> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-01-15 15:59:08,075 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018A963963C0>
+2026-01-15 15:59:08,077 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:08,079 - DEBUG - send_request_headers.complete
+2026-01-15 15:59:08,079 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 15:59:08,080 - DEBUG - send_request_body.complete
+2026-01-15 15:59:08,081 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:08,543 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Thu, 15 Jan 2026 14:59:05 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=0aef815617684891451818912edcb46ed66d45c0538655db73167170c64c24;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115225905d2962a99357f4f90'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 15:59:08,545 - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 15:59:08,547 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 15:59:08,549 - DEBUG - receive_response_body.complete
+2026-01-15 15:59:08,550 - DEBUG - response_closed.started
+2026-01-15 15:59:08,551 - DEBUG - response_closed.complete
+2026-01-15 15:59:08,552 - DEBUG - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "400 Bad Request"
+2026-01-15 15:59:08,552 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\zhipuai\core\_http_client.py", line 561, in _request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 15:59:08,594 - DEBUG - Not retrying
+2026-01-15 15:59:08,595 - DEBUG - Re-raising status error
+2026-01-15 15:59:08,637 - INFO - Batch 1 result: 0 folders
+2026-01-15 15:59:08,637 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 15:59:08,638 - DEBUG - Sending prompt to API (2019 chars)
+2026-01-15 15:59:08,639 - INFO - Calling API with model glm-4-flash
+2026-01-15 15:59:08,639 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:08,640 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:08,642 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:08,643 - DEBUG - send_request_headers.complete
+2026-01-15 15:59:08,644 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 15:59:08,646 - DEBUG - send_request_body.complete
+2026-01-15 15:59:08,647 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:09,001 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Thu, 15 Jan 2026 14:59:05 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152259059fc6b6d178754f4d'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 15:59:09,003 - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 15:59:09,005 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 15:59:09,006 - DEBUG - receive_response_body.complete
+2026-01-15 15:59:09,006 - DEBUG - response_closed.started
+2026-01-15 15:59:09,008 - DEBUG - response_closed.complete
+2026-01-15 15:59:09,008 - DEBUG - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "400 Bad Request"
+2026-01-15 15:59:09,009 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\zhipuai\core\_http_client.py", line 561, in _request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 15:59:09,009 - DEBUG - Not retrying
+2026-01-15 15:59:09,011 - DEBUG - Re-raising status error
+2026-01-15 15:59:09,015 - INFO - Batch 2 result: 0 folders
+2026-01-15 15:59:09,016 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 15:59:09,016 - DEBUG - Sending prompt to API (1379 chars)
+2026-01-15 15:59:09,016 - INFO - Calling API with model glm-4-flash
+2026-01-15 15:59:09,017 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:09,017 - DEBUG - temperature:0.3, top_p:0.7
+2026-01-15 15:59:09,021 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:09,022 - DEBUG - send_request_headers.complete
+2026-01-15 15:59:09,022 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 15:59:09,023 - DEBUG - send_request_body.complete
+2026-01-15 15:59:09,023 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 15:59:09,397 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Thu, 15 Jan 2026 14:59:06 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115225906f1f73dabcf074093'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 15:59:09,399 - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 15:59:09,400 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 15:59:09,401 - DEBUG - receive_response_body.complete
+2026-01-15 15:59:09,402 - DEBUG - response_closed.started
+2026-01-15 15:59:09,403 - DEBUG - response_closed.complete
+2026-01-15 15:59:09,405 - DEBUG - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "400 Bad Request"
+2026-01-15 15:59:09,406 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\zhipuai\core\_http_client.py", line 561, in _request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 15:59:09,408 - DEBUG - Not retrying
+2026-01-15 15:59:09,409 - DEBUG - Re-raising status error
+2026-01-15 15:59:09,415 - INFO - Batch 3 result: 0 folders
+2026-01-15 15:59:09,417 - INFO - Analysis complete: 0 folders proposed
+2026-01-15 15:59:13,354 - DEBUG - close.started
+2026-01-15 15:59:13,355 - DEBUG - close.complete
+2026-01-15 15:59:33,444 - DEBUG - Using proactor: IocpProactor
+2026-01-15 16:04:08,479 - DEBUG - Using proactor: IocpProactor
+2026-01-15 16:04:16,253 - INFO - Starting analysis of 121 files
+2026-01-15 16:04:16,253 - INFO - Created 3 batches
+2026-01-15 16:04:16,255 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 16:04:16,255 - DEBUG - Sending prompt to API (2057 chars)
+2026-01-15 16:04:16,255 - INFO - Calling API with model glm-4-flash
+2026-01-15 16:04:16,770 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-46a00ac6-b42f-480a-a8a8-f9b58fcbe4a2', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4-flash', 'max_tokens': 4096, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:04:16,890 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:04:16,890 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 16:04:17,395 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001791B0C8C80>
+2026-01-15 16:04:17,396 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001791A8B7350> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 16:04:17,857 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001791B104F50>
+2026-01-15 16:04:17,858 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:17,859 - DEBUG - send_request_headers.complete
+2026-01-15 16:04:17,860 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:04:17,861 - DEBUG - send_request_body.complete
+2026-01-15 16:04:17,861 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:18,649 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:04:15 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152304156f89730b7b274791'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:18,801 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 16:04:18,802 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:04:18,802 - DEBUG - receive_response_body.complete
+2026-01-15 16:04:18,803 - DEBUG - response_closed.started
+2026-01-15 16:04:18,804 - DEBUG - response_closed.complete
+2026-01-15 16:04:18,805 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "400 Bad Request" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:04:15 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152304156f89730b7b274791'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:18,805 - DEBUG - request_id: None
+2026-01-15 16:04:18,805 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 16:04:18,809 - DEBUG - Not retrying
+2026-01-15 16:04:18,809 - DEBUG - Re-raising status error
+2026-01-15 16:04:18,812 - ERROR - API error: BadRequestError: Error code: 400 - {'error': {'code': '1211', 'message': 'Unknown Model, please check the model code.'}}
+2026-01-15 16:04:18,813 - INFO - Batch 1 result: 0 folders
+2026-01-15 16:04:18,813 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 16:04:18,814 - DEBUG - Sending prompt to API (2019 chars)
+2026-01-15 16:04:18,814 - INFO - Calling API with model glm-4-flash
+2026-01-15 16:04:18,826 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:04:18,827 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:18,827 - DEBUG - send_request_headers.complete
+2026-01-15 16:04:18,828 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:04:18,829 - DEBUG - send_request_body.complete
+2026-01-15 16:04:18,829 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:20,011 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:04:16 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230416d3104a632d044dfb'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:20,145 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 16:04:20,146 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:04:20,147 - DEBUG - receive_response_body.complete
+2026-01-15 16:04:20,147 - DEBUG - response_closed.started
+2026-01-15 16:04:20,148 - DEBUG - response_closed.complete
+2026-01-15 16:04:20,148 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "400 Bad Request" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:04:16 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230416d3104a632d044dfb'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:20,150 - DEBUG - request_id: None
+2026-01-15 16:04:20,150 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 16:04:20,152 - DEBUG - Not retrying
+2026-01-15 16:04:20,152 - DEBUG - Re-raising status error
+2026-01-15 16:04:20,153 - ERROR - API error: BadRequestError: Error code: 400 - {'error': {'code': '1211', 'message': 'Unknown Model, please check the model code.'}}
+2026-01-15 16:04:20,153 - INFO - Batch 2 result: 0 folders
+2026-01-15 16:04:20,153 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 16:04:20,155 - DEBUG - Sending prompt to API (1379 chars)
+2026-01-15 16:04:20,155 - INFO - Calling API with model glm-4-flash
+2026-01-15 16:04:20,160 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:04:20,161 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:20,162 - DEBUG - send_request_headers.complete
+2026-01-15 16:04:20,163 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:04:20,163 - DEBUG - send_request_body.complete
+2026-01-15 16:04:20,163 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:04:21,305 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:04:17 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026011523041740c6f675b03b4999'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:21,369 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 400 Bad Request"
+2026-01-15 16:04:21,370 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:04:21,370 - DEBUG - receive_response_body.complete
+2026-01-15 16:04:21,371 - DEBUG - response_closed.started
+2026-01-15 16:04:21,371 - DEBUG - response_closed.complete
+2026-01-15 16:04:21,372 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "400 Bad Request" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:04:17 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '2026011523041740c6f675b03b4999'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:04:21,373 - DEBUG - request_id: None
+2026-01-15 16:04:21,373 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-01-15 16:04:21,375 - DEBUG - Not retrying
+2026-01-15 16:04:21,375 - DEBUG - Re-raising status error
+2026-01-15 16:04:21,376 - ERROR - API error: BadRequestError: Error code: 400 - {'error': {'code': '1211', 'message': 'Unknown Model, please check the model code.'}}
+2026-01-15 16:04:21,377 - INFO - Batch 3 result: 0 folders
+2026-01-15 16:04:21,377 - INFO - Analysis complete: 0 folders proposed
+2026-01-15 16:04:31,186 - DEBUG - close.started
+2026-01-15 16:04:31,189 - DEBUG - close.complete
+2026-01-15 16:06:00,167 - DEBUG - Using proactor: IocpProactor
+2026-01-15 16:06:11,877 - INFO - Starting analysis of 121 files
+2026-01-15 16:06:11,878 - INFO - Created 3 batches
+2026-01-15 16:06:11,878 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 16:06:11,878 - DEBUG - Sending prompt to API (2057 chars)
+2026-01-15 16:06:11,879 - INFO - Calling API with model glm-4.7
+2026-01-15 16:06:12,279 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-fae61552-29ee-4f59-a52a-14df160ddc69', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 4096, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:06:12,512 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:12,513 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 16:06:13,696 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000022A28327800>
+2026-01-15 16:06:13,697 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000022A27E82C50> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 16:06:14,151 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000022A2861B290>
+2026-01-15 16:06:14,152 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:14,153 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:14,155 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:14,155 - DEBUG - send_request_body.complete
+2026-01-15 16:06:14,155 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:14,940 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:11 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230611ca3f89cddb8d4d16'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:14,942 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:14,943 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:14,943 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:14,943 - DEBUG - response_closed.started
+2026-01-15 16:06:14,945 - DEBUG - response_closed.complete
+2026-01-15 16:06:14,945 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:11 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230611ca3f89cddb8d4d16'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:14,945 - DEBUG - request_id: None
+2026-01-15 16:06:14,946 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:14,949 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:14,949 - DEBUG - 2 retries left
+2026-01-15 16:06:14,950 - INFO - Retrying request to /chat/completions in 0.424732 seconds
+2026-01-15 16:06:15,376 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-fae61552-29ee-4f59-a52a-14df160ddc69', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 4096, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:06:15,377 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:15,379 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:15,379 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:15,379 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:15,380 - DEBUG - send_request_body.complete
+2026-01-15 16:06:15,380 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:16,569 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:13 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230612e1fcacdb3ba54a0d'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:16,570 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:16,571 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:16,571 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:16,572 - DEBUG - response_closed.started
+2026-01-15 16:06:16,572 - DEBUG - response_closed.complete
+2026-01-15 16:06:16,572 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:13 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230612e1fcacdb3ba54a0d'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:16,573 - DEBUG - request_id: None
+2026-01-15 16:06:16,573 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:16,575 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:16,575 - DEBUG - 1 retry left
+2026-01-15 16:06:16,575 - INFO - Retrying request to /chat/completions in 0.911574 seconds
+2026-01-15 16:06:17,488 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-fae61552-29ee-4f59-a52a-14df160ddc69', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 4096, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:06:17,490 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:17,491 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:17,492 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:17,492 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:17,493 - DEBUG - send_request_body.complete
+2026-01-15 16:06:17,493 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:18,629 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:15 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152306157671924900c24747'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:18,630 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:18,630 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:18,631 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:18,631 - DEBUG - response_closed.started
+2026-01-15 16:06:18,632 - DEBUG - response_closed.complete
+2026-01-15 16:06:18,632 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:15 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152306157671924900c24747'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:18,633 - DEBUG - request_id: None
+2026-01-15 16:06:18,633 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:18,634 - DEBUG - Re-raising status error
+2026-01-15 16:06:18,635 - ERROR - API error: RateLimitError: Error code: 429 - {'error': {'code': '1113', 'message': 'Insufficient balance or no resource package. Please recharge.'}}
+2026-01-15 16:06:18,636 - INFO - Batch 1 result: 0 folders
+2026-01-15 16:06:18,637 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 16:06:18,637 - DEBUG - Sending prompt to API (2019 chars)
+2026-01-15 16:06:18,637 - INFO - Calling API with model glm-4.7
+2026-01-15 16:06:18,648 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:18,649 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:18,650 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:18,651 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:18,651 - DEBUG - send_request_body.complete
+2026-01-15 16:06:18,652 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:20,290 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:16 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026011523061616446849aeff4459'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:20,291 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:20,291 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:20,292 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:20,292 - DEBUG - response_closed.started
+2026-01-15 16:06:20,293 - DEBUG - response_closed.complete
+2026-01-15 16:06:20,293 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:16 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '2026011523061616446849aeff4459'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:20,293 - DEBUG - request_id: None
+2026-01-15 16:06:20,295 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:20,295 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:20,296 - DEBUG - 2 retries left
+2026-01-15 16:06:20,297 - INFO - Retrying request to /chat/completions in 0.494342 seconds
+2026-01-15 16:06:20,795 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:20,795 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:20,796 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:20,797 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:20,797 - DEBUG - send_request_body.complete
+2026-01-15 16:06:20,798 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:21,813 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:18 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152306182ff008526fda4e82'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:21,815 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:21,816 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:21,817 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:21,817 - DEBUG - response_closed.started
+2026-01-15 16:06:21,818 - DEBUG - response_closed.complete
+2026-01-15 16:06:21,818 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:18 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152306182ff008526fda4e82'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:21,819 - DEBUG - request_id: None
+2026-01-15 16:06:21,819 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:21,820 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:21,821 - DEBUG - 1 retry left
+2026-01-15 16:06:21,821 - INFO - Retrying request to /chat/completions in 0.838662 seconds
+2026-01-15 16:06:22,669 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:22,865 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:22,867 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:22,868 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:22,869 - DEBUG - send_request_body.complete
+2026-01-15 16:06:22,869 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:23,670 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:20 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230620d26b841ae3a04294'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:23,671 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:23,671 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:23,672 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:23,673 - DEBUG - response_closed.started
+2026-01-15 16:06:23,673 - DEBUG - response_closed.complete
+2026-01-15 16:06:23,675 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:20 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230620d26b841ae3a04294'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:23,676 - DEBUG - request_id: None
+2026-01-15 16:06:23,678 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:23,680 - DEBUG - Re-raising status error
+2026-01-15 16:06:23,681 - ERROR - API error: RateLimitError: Error code: 429 - {'error': {'code': '1113', 'message': 'Insufficient balance or no resource package. Please recharge.'}}
+2026-01-15 16:06:23,682 - INFO - Batch 2 result: 0 folders
+2026-01-15 16:06:23,683 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 16:06:23,683 - DEBUG - Sending prompt to API (1379 chars)
+2026-01-15 16:06:23,685 - INFO - Calling API with model glm-4.7
+2026-01-15 16:06:23,696 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:23,698 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:23,700 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:23,700 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:23,702 - DEBUG - send_request_body.complete
+2026-01-15 16:06:23,702 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:24,591 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:21 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230621da5a725bd0054d72'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:24,592 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:24,593 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:24,593 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:24,593 - DEBUG - response_closed.started
+2026-01-15 16:06:24,595 - DEBUG - response_closed.complete
+2026-01-15 16:06:24,595 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:21 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230621da5a725bd0054d72'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:24,596 - DEBUG - request_id: None
+2026-01-15 16:06:24,597 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:24,600 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:24,601 - DEBUG - 2 retries left
+2026-01-15 16:06:24,602 - INFO - Retrying request to /chat/completions in 0.436669 seconds
+2026-01-15 16:06:25,042 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:25,043 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:25,043 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:25,044 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:25,044 - DEBUG - send_request_body.complete
+2026-01-15 16:06:25,045 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:26,639 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:22 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026011523062247c1c2660e804d5f'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:26,640 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:26,640 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:26,642 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:26,642 - DEBUG - response_closed.started
+2026-01-15 16:06:26,644 - DEBUG - response_closed.complete
+2026-01-15 16:06:26,644 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:22 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '2026011523062247c1c2660e804d5f'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:26,645 - DEBUG - request_id: None
+2026-01-15 16:06:26,645 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:26,647 - DEBUG - Retrying due to status code 429
+2026-01-15 16:06:26,648 - DEBUG - 1 retry left
+2026-01-15 16:06:26,649 - INFO - Retrying request to /chat/completions in 0.933410 seconds
+2026-01-15 16:06:27,589 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions
+2026-01-15 16:06:27,590 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:27,591 - DEBUG - send_request_headers.complete
+2026-01-15 16:06:27,591 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:06:27,591 - DEBUG - send_request_body.complete
+2026-01-15 16:06:27,591 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:06:28,502 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:06:25 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230625d8094fe031ec4c9e'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:28,504 - INFO - HTTP Request: POST https://api.z.ai/api/paas/v4/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-01-15 16:06:28,505 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:06:28,507 - DEBUG - receive_response_body.complete
+2026-01-15 16:06:28,508 - DEBUG - response_closed.started
+2026-01-15 16:06:28,509 - DEBUG - response_closed.complete
+2026-01-15 16:06:28,510 - DEBUG - HTTP Response: POST https://api.z.ai/api/paas/v4/chat/completions "429 Too Many Requests" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:06:25 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230625d8094fe031ec4c9e'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains')])
+2026-01-15 16:06:28,511 - DEBUG - request_id: None
+2026-01-15 16:06:28,512 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\openai\_base_client.py", line 1027, in request
+    response.raise_for_status()
+  File "C:\ProgramData\anaconda3\envs\orga\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.z.ai/api/paas/v4/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-01-15 16:06:28,513 - DEBUG - Re-raising status error
+2026-01-15 16:06:28,515 - ERROR - API error: RateLimitError: Error code: 429 - {'error': {'code': '1113', 'message': 'Insufficient balance or no resource package. Please recharge.'}}
+2026-01-15 16:06:28,515 - INFO - Batch 3 result: 0 folders
+2026-01-15 16:06:28,516 - INFO - Analysis complete: 0 folders proposed
+2026-01-15 16:07:41,276 - DEBUG - close.started
+2026-01-15 16:07:41,278 - DEBUG - close.complete
+2026-01-15 16:08:44,609 - DEBUG - Using proactor: IocpProactor
+2026-01-15 16:08:58,286 - INFO - Starting analysis of 121 files
+2026-01-15 16:08:58,287 - INFO - Created 3 batches
+2026-01-15 16:08:58,287 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 16:08:58,288 - DEBUG - Sending prompt to API (2057 chars)
+2026-01-15 16:08:58,288 - INFO - Calling API with model glm-4.7
+2026-01-15 16:08:58,778 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a01ec3ea-1e69-441e-83e5-f6c4dca36163', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 4096, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:08:59,182 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:08:59,183 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 16:09:00,107 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209A1F6C050>
+2026-01-15 16:09:00,108 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000209A170B850> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 16:09:01,324 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209A1F3FC20>
+2026-01-15 16:09:01,324 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:09:01,327 - DEBUG - send_request_headers.complete
+2026-01-15 16:09:01,327 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:09:01,328 - DEBUG - send_request_body.complete
+2026-01-15 16:09:01,329 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:12:04,954 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:10:49 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115230858be339ce9c0b94df0'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:12:04,954 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:12:04,955 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:12:04,957 - DEBUG - receive_response_body.complete
+2026-01-15 16:12:04,958 - DEBUG - response_closed.started
+2026-01-15 16:12:04,958 - DEBUG - response_closed.complete
+2026-01-15 16:12:04,958 - DEBUG - close.started
+2026-01-15 16:12:04,959 - DEBUG - close.complete
+2026-01-15 16:12:04,959 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:10:49 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115230858be339ce9c0b94df0'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:12:04,959 - DEBUG - request_id: None
+2026-01-15 16:12:04,966 - DEBUG - API response received (1238 chars)
+2026-01-15 16:12:04,967 - ERROR - JSON parsing error: Unterminated string starting at: line 48 column 7 (char 1179)
+2026-01-15 16:12:04,967 - ERROR - Raw content: {
+  "folders": {
+    "Cours_Master1": [
+      "ANSWER - CASE STUDY HA_M1 IRT 2425.pdf",
+      "Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx",
+      "big_data+quizz.pdf",
+      "big_data.md",
+      "big_data1.pdf",
+      "Cours1 -IOT.pdf",
+      "DevOps - Master1 - 2024 - 2025 (1).pptx",
+      "DevOps - Master1 - 2024 - 2025.pptx",
+      "Elastic Search.pptx",
+      "EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf",
+      "ETUDE DE CAS .pdf",
+      "DLwithOpenCV.pdf",
+   ...
+2026-01-15 16:12:04,967 - INFO - Batch 1 result: 0 folders
+2026-01-15 16:12:04,967 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 16:12:04,967 - DEBUG - Sending prompt to API (2019 chars)
+2026-01-15 16:12:04,967 - INFO - Calling API with model glm-4.7
+2026-01-15 16:12:04,987 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:12:04,987 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 16:12:06,095 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209A2019E80>
+2026-01-15 16:12:06,095 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000209A170B850> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 16:12:06,503 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000209A2019BE0>
+2026-01-15 16:12:06,503 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:12:06,503 - DEBUG - send_request_headers.complete
+2026-01-15 16:12:06,504 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:12:06,504 - DEBUG - send_request_body.complete
+2026-01-15 16:12:06,504 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:13:49,484 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:13:46 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152312043944f33ca5474443'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:13:49,485 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:13:49,485 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:13:49,486 - DEBUG - receive_response_body.complete
+2026-01-15 16:13:49,487 - DEBUG - response_closed.started
+2026-01-15 16:13:49,487 - DEBUG - response_closed.complete
+2026-01-15 16:13:49,488 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:13:46 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152312043944f33ca5474443'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:13:49,489 - DEBUG - request_id: None
+2026-01-15 16:13:49,490 - DEBUG - API response received (0 chars)
+2026-01-15 16:13:49,490 - ERROR - JSON parsing error: Expecting value: line 1 column 1 (char 0)
+2026-01-15 16:13:49,491 - ERROR - Raw content: ...
+2026-01-15 16:13:49,491 - INFO - Batch 2 result: 0 folders
+2026-01-15 16:13:49,492 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 16:13:49,492 - DEBUG - Sending prompt to API (1379 chars)
+2026-01-15 16:13:49,493 - INFO - Calling API with model glm-4.7
+2026-01-15 16:13:49,497 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:13:49,497 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:13:49,498 - DEBUG - send_request_headers.complete
+2026-01-15 16:13:49,498 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:13:49,499 - DEBUG - send_request_body.complete
+2026-01-15 16:13:49,499 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:14:39,953 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:14:37 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152313486b20d7d8ce0944d8'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:14:39,954 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:14:39,954 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:14:39,955 - DEBUG - receive_response_body.complete
+2026-01-15 16:14:39,955 - DEBUG - response_closed.started
+2026-01-15 16:14:39,955 - DEBUG - response_closed.complete
+2026-01-15 16:14:39,955 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:14:37 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152313486b20d7d8ce0944d8'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:14:39,956 - DEBUG - request_id: None
+2026-01-15 16:14:39,956 - DEBUG - API response received (929 chars)
+2026-01-15 16:14:39,957 - INFO - Successfully parsed JSON response
+2026-01-15 16:14:39,957 - INFO - Batch 3 result: 6 folders
+2026-01-15 16:14:39,958 - INFO - Analysis complete: 6 folders proposed
+2026-01-15 16:14:40,073 - DEBUG - close.started
+2026-01-15 16:14:40,074 - DEBUG - close.complete
+2026-01-15 16:25:51,957 - DEBUG - Using proactor: IocpProactor
+2026-01-15 16:26:03,107 - INFO - Starting analysis of 121 files
+2026-01-15 16:26:03,107 - INFO - Created 3 batches
+2026-01-15 16:26:03,107 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 16:26:03,107 - DEBUG -   - 2025-08-29 16-08-33.mkv (.mkv)
+2026-01-15 16:26:03,107 - DEBUG -   - 460960136_500760469515737_8100256044446045412_n.jpg (.jpg)
+2026-01-15 16:26:03,107 - DEBUG -   - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx (.pptx)
+2026-01-15 16:26:03,107 - DEBUG -   - audio_1.mp3.txt (.txt)
+2026-01-15 16:26:03,107 - DEBUG -   - audio_2.mp3.txt (.txt)
+2026-01-15 16:26:03,107 - DEBUG -   - auxilium_architecture.png (.png)
+2026-01-15 16:26:03,107 - DEBUG -   - avis.ipynb (.ipynb)
+2026-01-15 16:26:03,107 - DEBUG -   - avis2.ipynb (.ipynb)
+2026-01-15 16:26:03,107 - DEBUG -   - bdd.zip (.zip)
+2026-01-15 16:26:03,107 - DEBUG -   - big_data+quizz.pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - big_data.md (.md)
+2026-01-15 16:26:03,107 - DEBUG -   - big_data1.pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - classes.py (.py)
+2026-01-15 16:26:03,107 - DEBUG -   - Codedutravail (1).ipynb (.ipynb)
+2026-01-15 16:26:03,107 - DEBUG -   - Codedutravail.ipynb (.ipynb)
+2026-01-15 16:26:03,107 - DEBUG -   - Contrat_de_Bail_Commercial[1].pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - Cours1 -IOT.pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - CV WABI Andyl .pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - cv.pdf (.pdf)
+2026-01-15 16:26:03,107 - DEBUG -   - dataset_formatter.json (.json)
+2026-01-15 16:26:03,107 - DEBUG -   - dataset_llama32.json (.json)
+2026-01-15 16:26:03,107 - DEBUG -   - Desktop.zip (.zip)
+2026-01-15 16:26:03,108 - DEBUG -   - DevOps - Master1 - 2024 - 2025 (1).pptx (.pptx)
+2026-01-15 16:26:03,108 - DEBUG -   - DevOps - Master1 - 2024 - 2025.pptx (.pptx)
+2026-01-15 16:26:03,108 - DEBUG -   - devopsresume.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - DLwithOpenCV.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - Dossier Médical sommeil.docx (.docx)
+2026-01-15 16:26:03,108 - DEBUG -   - DP+CV.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - Editor _ Mermaid Chart-2025-06-21-221043.png (.png)
+2026-01-15 16:26:03,108 - DEBUG -   - Elastic Search.pptx (.pptx)
+2026-01-15 16:26:03,108 - DEBUG -   - elbow.ipynb (.ipynb)
+2026-01-15 16:26:03,108 - DEBUG -   - Elvys.jpg (.jpg)
+2026-01-15 16:26:03,108 - DEBUG -   - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - ETUDE DE CAS .pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - exo1.jpg (.jpg)
+2026-01-15 16:26:03,108 - DEBUG -   - exo2.jpg (.jpg)
+2026-01-15 16:26:03,108 - DEBUG -   - exo3.jpg (.jpg)
+2026-01-15 16:26:03,108 - DEBUG -   - exo_HA.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - Finetune.ipynb (.ipynb)
+2026-01-15 16:26:03,108 - DEBUG -   - flemmix - Peacemaker - Saison 2 Streaming.mp4 (.mp4)
+2026-01-15 16:26:03,108 - DEBUG -   - GlossaireAI.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - GlossaireAI.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - grille.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - grille.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - HA.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - HA.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG -   - ia.md (.md)
+2026-01-15 16:26:03,108 - DEBUG -   - ia2.pdf (.pdf)
+2026-01-15 16:26:03,108 - DEBUG - Sending prompt to API (2057 chars)
+2026-01-15 16:26:03,108 - INFO - Calling API with model glm-4.7
+2026-01-15 16:26:03,412 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-bfc138e5-e4f2-4c79-884a-c508af45b493', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 32000, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 16:26:03,511 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:26:03,511 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 16:26:04,281 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000206899563F0>
+2026-01-15 16:26:04,282 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002068913C950> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 16:26:04,654 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002068956ECC0>
+2026-01-15 16:26:04,654 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:26:04,655 - DEBUG - send_request_headers.complete
+2026-01-15 16:26:04,655 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:26:04,655 - DEBUG - send_request_body.complete
+2026-01-15 16:26:04,655 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:28:25,553 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:28:22 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202601152326028cf77403ce15478b'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:28:25,555 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:28:25,555 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:28:25,555 - DEBUG - receive_response_body.complete
+2026-01-15 16:28:25,555 - DEBUG - response_closed.started
+2026-01-15 16:28:25,556 - DEBUG - response_closed.complete
+2026-01-15 16:28:25,556 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:28:22 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '202601152326028cf77403ce15478b'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:28:25,556 - DEBUG - request_id: None
+2026-01-15 16:28:25,569 - DEBUG - API response received (1740 chars)
+2026-01-15 16:28:25,569 - INFO - Successfully parsed JSON response
+2026-01-15 16:28:25,569 - INFO - Files in response: 50/50
+2026-01-15 16:28:25,569 - INFO - Batch 1 result: 6 folders
+2026-01-15 16:28:25,570 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 16:28:25,570 - DEBUG -   - index (2).html (.html)
+2026-01-15 16:28:25,570 - DEBUG -   - index.html (.html)
+2026-01-15 16:28:25,570 - DEBUG -   - instructions.txt (.txt)
+2026-01-15 16:28:25,570 - DEBUG -   - iot-td.pdf (.pdf)
+2026-01-15 16:28:25,570 - DEBUG -   - iot.md (.md)
+2026-01-15 16:28:25,570 - DEBUG -   - iot.pdf (.pdf)
+2026-01-15 16:28:25,571 - DEBUG -   - iot1.pdf (.pdf)
+2026-01-15 16:28:25,571 - DEBUG -   - ircodefinder_Neon.csv (.csv)
+2026-01-15 16:28:25,571 - DEBUG -   - ircodefinder_Olimpia Splendid.csv (.csv)
+2026-01-15 16:28:25,571 - DEBUG -   - ircodefinder_QURAN LAMP.csv (.csv)
+2026-01-15 16:28:25,571 - DEBUG -   - Llama3_2_(1B_and_3B)_Conversational.ipynb (.ipynb)
+2026-01-15 16:28:25,571 - DEBUG -   - lm.md (.md)
+2026-01-15 16:28:25,571 - DEBUG -   - lm.pdf (.pdf)
+2026-01-15 16:28:25,571 - DEBUG -   - logo.svg (.svg)
+2026-01-15 16:28:25,571 - DEBUG -   - MARKETING.pdf (.pdf)
+2026-01-15 16:28:25,571 - DEBUG -   - Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-07-23-161053.png (.png)
+2026-01-15 16:28:25,571 - DEBUG -   - mermaid-diagram-2025-02-18-185146.png (.png)
+2026-01-15 16:28:25,571 - DEBUG -   - mermaid-diagram-2025-02-18-185235.svg (.svg)
+2026-01-15 16:28:25,571 - DEBUG -   - Montserrat_Alternates.zip (.zip)
+2026-01-15 16:28:25,571 - DEBUG -   - mqtt.zip (.zip)
+2026-01-15 16:28:25,571 - DEBUG -   - Office_2016-24_C2R_x64_FR_16.0.18925.20158.ISO (.iso)
+2026-01-15 16:28:25,571 - DEBUG -   - oracle.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - oracle.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - Page_de_garde_TP_Audit.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - pdfs.zip (.zip)
+2026-01-15 16:28:25,572 - DEBUG -   - prix.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - QCM.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - QCM.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - quizz_sc.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - quizz_sc.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - Rapport_Audit.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - Rapport_Audit.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - Rapport_Audit[1].pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - Resume_SI.md (.md)
+2026-01-15 16:28:25,572 - DEBUG -   - Resume_SI.pdf (.pdf)
+2026-01-15 16:28:25,572 - DEBUG -   - Rogue Company.url (.url)
+2026-01-15 16:28:25,572 - DEBUG -   - Récap.md (.md)
+2026-01-15 16:28:25,573 - DEBUG -   - Résumé cmd docker.txt (.txt)
+2026-01-15 16:28:25,573 - DEBUG -   - Résumé_Introduction_IA.md (.md)
+2026-01-15 16:28:25,573 - DEBUG -   - Résumé_Introduction_IA.pdf (.pdf)
+2026-01-15 16:28:25,573 - DEBUG -   - Sans-titre-2025-07-23-1245.png (.png)
+2026-01-15 16:28:25,573 - DEBUG -   - sc.md (.md)
+2026-01-15 16:28:25,573 - DEBUG -   - sc.pdf (.pdf)
+2026-01-15 16:28:25,573 - DEBUG -   - speech.txt (.txt)
+2026-01-15 16:28:25,573 - DEBUG -   - SPLITGATE Arena Reloaded.url (.url)
+2026-01-15 16:28:25,573 - DEBUG -   - spotify_playlists.zip (.zip)
+2026-01-15 16:28:25,586 - DEBUG -   - TD_IoT-IFRI-2024.pdf (.pdf)
+2026-01-15 16:28:25,586 - DEBUG -   - TermesAI.pdf (.pdf)
+2026-01-15 16:28:25,586 - DEBUG -   - Theme.md (.md)
+2026-01-15 16:28:25,587 - DEBUG - Sending prompt to API (2019 chars)
+2026-01-15 16:28:25,587 - INFO - Calling API with model glm-4.7
+2026-01-15 16:28:25,595 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:28:25,596 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:28:25,596 - DEBUG - send_request_headers.complete
+2026-01-15 16:28:25,596 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:28:25,597 - DEBUG - send_request_body.complete
+2026-01-15 16:28:25,597 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:31:22,127 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:31:19 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026011523282310cde22c3c06478b'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:31:22,128 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:31:22,128 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:31:22,129 - DEBUG - receive_response_body.complete
+2026-01-15 16:31:22,129 - DEBUG - response_closed.started
+2026-01-15 16:31:22,129 - DEBUG - response_closed.complete
+2026-01-15 16:31:22,130 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:31:19 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '2026011523282310cde22c3c06478b'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:31:22,130 - DEBUG - request_id: None
+2026-01-15 16:31:22,131 - DEBUG - API response received (1795 chars)
+2026-01-15 16:31:22,131 - INFO - Successfully parsed JSON response
+2026-01-15 16:31:22,131 - INFO - Files in response: 50/50
+2026-01-15 16:31:22,131 - INFO - Batch 2 result: 10 folders
+2026-01-15 16:31:22,131 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 16:31:22,134 - DEBUG -   - Titan_One.zip (.zip)
+2026-01-15 16:31:22,134 - DEBUG -   - TP IA.zip (.zip)
+2026-01-15 16:31:22,134 - DEBUG -   - TP M1 2024-2025 Groupe 3.zip (.zip)
+2026-01-15 16:31:22,134 - DEBUG -   - tp-masterun-2025-main.zip (.zip)
+2026-01-15 16:31:22,134 - DEBUG -   - TP_AI.zip (.zip)
+2026-01-15 16:31:22,135 - DEBUG -   - TP_audit.md (.md)
+2026-01-15 16:31:22,135 - DEBUG -   - TP_audit.pdf (.pdf)
+2026-01-15 16:31:22,135 - DEBUG -   - TP_audit1.pdf (.pdf)
+2026-01-15 16:31:22,135 - DEBUG -   - Tp_HA - Copie.md (.md)
+2026-01-15 16:31:22,135 - DEBUG -   - Tp_HA - detailed.pdf (.pdf)
+2026-01-15 16:31:22,135 - DEBUG -   - Tp_HA-short[1].pdf (.pdf)
+2026-01-15 16:31:22,135 - DEBUG -   - Tp_HA.md (.md)
+2026-01-15 16:31:22,135 - DEBUG -   - Tp_HA.pdf (.pdf)
+2026-01-15 16:31:22,135 - DEBUG -   - Travaux Pratiques(Récupération automatique).xlsx (.xlsx)
+2026-01-15 16:31:22,135 - DEBUG -   - Travaux Pratiques.xlsx (.xlsx)
+2026-01-15 16:31:22,135 - DEBUG -   - truck-tires.png (.png)
+2026-01-15 16:31:22,136 - DEBUG -   - universal.apk (.apk)
+2026-01-15 16:31:22,136 - DEBUG -   - Unsolved Case.url (.url)
+2026-01-15 16:31:22,136 - DEBUG -   - WhatsApp Image 2025-07-09 à 20.30.45_1de4fa2d.jpg (.jpg)
+2026-01-15 16:31:22,136 - DEBUG -   - WIN10.PRO.AIO.SUPERLITE+SE+COMPACT.U8.X64.(WPE+).ISO (.iso)
+2026-01-15 16:31:22,136 - DEBUG - Sending prompt to API (1379 chars)
+2026-01-15 16:31:22,136 - INFO - Calling API with model glm-4.7
+2026-01-15 16:31:22,141 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 16:31:22,141 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 16:31:22,142 - DEBUG - send_request_headers.complete
+2026-01-15 16:31:22,142 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 16:31:22,142 - DEBUG - send_request_body.complete
+2026-01-15 16:31:22,143 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 16:32:30,938 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 15:32:28 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260115233120d7e21243f86a4195'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 16:32:30,939 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 16:32:30,939 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 16:32:30,940 - DEBUG - receive_response_body.complete
+2026-01-15 16:32:30,940 - DEBUG - response_closed.started
+2026-01-15 16:32:30,940 - DEBUG - response_closed.complete
+2026-01-15 16:32:30,940 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 15:32:28 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260115233120d7e21243f86a4195'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 16:32:30,941 - DEBUG - request_id: None
+2026-01-15 16:32:30,942 - DEBUG - API response received (1015 chars)
+2026-01-15 16:32:30,942 - INFO - Successfully parsed JSON response
+2026-01-15 16:32:30,942 - INFO - Files in response: 21/21
+2026-01-15 16:32:30,942 - INFO - Batch 3 result: 9 folders
+2026-01-15 16:32:30,942 - INFO - Analysis complete: 22 folders proposed
+2026-01-15 16:32:44,398 - DEBUG - close.started
+2026-01-15 16:32:44,399 - DEBUG - close.complete
+2026-01-15 16:59:34,696 - DEBUG - Using proactor: IocpProactor
+2026-01-15 17:00:06,331 - INFO - Starting analysis of 121 files
+2026-01-15 17:00:06,331 - INFO - Created 3 batches
+2026-01-15 17:00:06,331 - INFO - Analyzing batch 1/3 with 50 files
+2026-01-15 17:00:06,331 - DEBUG -   - 2025-08-29 16-08-33.mkv (.mkv)
+2026-01-15 17:00:06,331 - DEBUG -   - 460960136_500760469515737_8100256044446045412_n.jpg (.jpg)
+2026-01-15 17:00:06,331 - DEBUG -   - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx (.pptx)
+2026-01-15 17:00:06,331 - DEBUG -   - audio_1.mp3.txt (.txt)
+2026-01-15 17:00:06,331 - DEBUG -   - audio_2.mp3.txt (.txt)
+2026-01-15 17:00:06,331 - DEBUG -   - auxilium_architecture.png (.png)
+2026-01-15 17:00:06,331 - DEBUG -   - avis.ipynb (.ipynb)
+2026-01-15 17:00:06,331 - DEBUG -   - avis2.ipynb (.ipynb)
+2026-01-15 17:00:06,331 - DEBUG -   - bdd.zip (.zip)
+2026-01-15 17:00:06,331 - DEBUG -   - big_data+quizz.pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - big_data.md (.md)
+2026-01-15 17:00:06,331 - DEBUG -   - big_data1.pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - classes.py (.py)
+2026-01-15 17:00:06,331 - DEBUG -   - Codedutravail (1).ipynb (.ipynb)
+2026-01-15 17:00:06,331 - DEBUG -   - Codedutravail.ipynb (.ipynb)
+2026-01-15 17:00:06,331 - DEBUG -   - Contrat_de_Bail_Commercial[1].pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - Cours1 -IOT.pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - CV WABI Andyl .pdf (.pdf)
+2026-01-15 17:00:06,331 - DEBUG -   - cv.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - dataset_formatter.json (.json)
+2026-01-15 17:00:06,333 - DEBUG -   - dataset_llama32.json (.json)
+2026-01-15 17:00:06,333 - DEBUG -   - Desktop.zip (.zip)
+2026-01-15 17:00:06,333 - DEBUG -   - DevOps - Master1 - 2024 - 2025 (1).pptx (.pptx)
+2026-01-15 17:00:06,333 - DEBUG -   - DevOps - Master1 - 2024 - 2025.pptx (.pptx)
+2026-01-15 17:00:06,333 - DEBUG -   - devopsresume.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - DLwithOpenCV.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - Dossier Médical sommeil.docx (.docx)
+2026-01-15 17:00:06,333 - DEBUG -   - DP+CV.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - Editor _ Mermaid Chart-2025-06-21-221043.png (.png)
+2026-01-15 17:00:06,333 - DEBUG -   - Elastic Search.pptx (.pptx)
+2026-01-15 17:00:06,333 - DEBUG -   - elbow.ipynb (.ipynb)
+2026-01-15 17:00:06,333 - DEBUG -   - Elvys.jpg (.jpg)
+2026-01-15 17:00:06,333 - DEBUG -   - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - ETUDE DE CAS .pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - exo1.jpg (.jpg)
+2026-01-15 17:00:06,333 - DEBUG -   - exo2.jpg (.jpg)
+2026-01-15 17:00:06,333 - DEBUG -   - exo3.jpg (.jpg)
+2026-01-15 17:00:06,333 - DEBUG -   - exo_HA.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - Finetune.ipynb (.ipynb)
+2026-01-15 17:00:06,333 - DEBUG -   - flemmix - Peacemaker - Saison 2 Streaming.mp4 (.mp4)
+2026-01-15 17:00:06,333 - DEBUG -   - GlossaireAI.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - GlossaireAI.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - grille.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - grille.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - HA.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - HA.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG -   - ia.md (.md)
+2026-01-15 17:00:06,333 - DEBUG -   - ia2.pdf (.pdf)
+2026-01-15 17:00:06,333 - DEBUG - Sending prompt to API (2058 chars)
+2026-01-15 17:00:06,333 - INFO - Calling API with model glm-4.7
+2026-01-15 17:00:06,488 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-eea1744c-1aea-4594-bc04-fac03586ccb2', 'json_data': {'messages': [{'role': 'system', 'content': "Tu es un assistant d'organisation de fichiers. Tu réponds uniquement en JSON valide."}, {'role': 'user', 'content': 'Tu es un assistant d\'organisation de fichiers. Analyse cette liste de fichiers et propose une structure de dossiers logique basée sur leur contenu sémantique.\n\nRègles importantes:\n- Crée des noms de dossiers descriptifs (en français OU en anglais selon le contenu des fichiers)\n- Regroupe par THÈME/PROJET, PAS par extension de fichier\n- Maximum 10-15 dossiers racine\n- Profondeur maximale: 2 niveaux (ex: "Projets/Client-Alpha")\n- Mets les fichiers généraux ou difficiles à classer dans un dossier "Misc" ou "Divers"\n- Retourne UNIQUEMENT du JSON valide, sans aucun texte avant ou après\n\n\nFichiers à organiser:\n  - 2025-08-29 16-08-33.mkv\n  - 460960136_500760469515737_8100256044446045412_n.jpg\n  - ANSWER - CASE STUDY HA_M1 IRT 2425.pdf\n  - Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx\n  - audio_1.mp3.txt\n  - audio_2.mp3.txt\n  - auxilium_architecture.png\n  - avis.ipynb\n  - avis2.ipynb\n  - bdd.zip\n  - big_data+quizz.pdf\n  - big_data.md\n  - big_data1.pdf\n  - classes.py\n  - Codedutravail (1).ipynb\n  - Codedutravail.ipynb\n  - Contrat_de_Bail_Commercial[1].pdf\n  - Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf\n  - Cours1 -IOT.pdf\n  - CV WABI Andyl .pdf\n  - cv.pdf\n  - dataset_formatter.json\n  - dataset_llama32.json\n  - Desktop.zip\n  - DevOps - Master1 - 2024 - 2025 (1).pptx\n  - DevOps - Master1 - 2024 - 2025.pptx\n  - devopsresume.pdf\n  - DLwithOpenCV.pdf\n  - Dossier Médical sommeil.docx\n  - DP+CV.md\n  - Editor _ Mermaid Chart-2025-06-21-221043.png\n  - Elastic Search.pptx\n  - elbow.ipynb\n  - Elvys.jpg\n  - EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf\n  - ETUDE DE CAS .pdf\n  - exo1.jpg\n  - exo2.jpg\n  - exo3.jpg\n  - exo_HA.md\n  - Finetune.ipynb\n  - flemmix - Peacemaker - Saison 2 Streaming.mp4\n  - GlossaireAI.md\n  - GlossaireAI.pdf\n  - grille.md\n  - grille.pdf\n  - HA.md\n  - HA.pdf\n  - ia.md\n  - ia2.pdf\n\nFormat de sortie attendu (JSON uniquement):\n{\n  "folders": {\n    "NomDuDossier": ["fichier1.ext", "fichier2.ext"],\n    "Projets/Sous-Dossier": ["fichier3.ext"]\n  },\n  "conflicts": []\n}'}], 'model': 'glm-4.7', 'max_tokens': 64000, 'temperature': 0.3, 'top_p': 0.7}}
+2026-01-15 17:00:06,601 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 17:00:06,601 - DEBUG - connect_tcp.started host='api.z.ai' port=443 local_address=None timeout=5.0 socket_options=None
+2026-01-15 17:00:07,697 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000017852368140>
+2026-01-15 17:00:07,697 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000178524C66D0> server_hostname='api.z.ai' timeout=5.0
+2026-01-15 17:00:08,056 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000017853BB2060>
+2026-01-15 17:00:08,056 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 17:00:08,057 - DEBUG - send_request_headers.complete
+2026-01-15 17:00:08,057 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 17:00:08,057 - DEBUG - send_request_body.complete
+2026-01-15 17:00:08,058 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 17:02:55,522 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 16:02:52 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026011600000552bae6fd362b4d02'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 17:02:55,523 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 17:02:55,524 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 17:02:55,524 - DEBUG - receive_response_body.complete
+2026-01-15 17:02:55,524 - DEBUG - response_closed.started
+2026-01-15 17:02:55,525 - DEBUG - response_closed.complete
+2026-01-15 17:02:55,525 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 16:02:52 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '2026011600000552bae6fd362b4d02'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 17:02:55,525 - DEBUG - request_id: None
+2026-01-15 17:02:55,538 - DEBUG - API response received (2028 chars)
+2026-01-15 17:02:55,538 - INFO - Successfully parsed JSON response
+2026-01-15 17:02:55,538 - INFO - Files in response: 50/50
+2026-01-15 17:02:55,538 - INFO - Batch 1 result: 16 folders
+2026-01-15 17:02:55,539 - INFO - Analyzing batch 2/3 with 50 files
+2026-01-15 17:02:55,539 - DEBUG -   - index (2).html (.html)
+2026-01-15 17:02:55,539 - DEBUG -   - index.html (.html)
+2026-01-15 17:02:55,539 - DEBUG -   - instructions.txt (.txt)
+2026-01-15 17:02:55,539 - DEBUG -   - iot-td.pdf (.pdf)
+2026-01-15 17:02:55,539 - DEBUG -   - iot.md (.md)
+2026-01-15 17:02:55,539 - DEBUG -   - iot.pdf (.pdf)
+2026-01-15 17:02:55,539 - DEBUG -   - iot1.pdf (.pdf)
+2026-01-15 17:02:55,539 - DEBUG -   - ircodefinder_Neon.csv (.csv)
+2026-01-15 17:02:55,539 - DEBUG -   - ircodefinder_Olimpia Splendid.csv (.csv)
+2026-01-15 17:02:55,539 - DEBUG -   - ircodefinder_QURAN LAMP.csv (.csv)
+2026-01-15 17:02:55,539 - DEBUG -   - Llama3_2_(1B_and_3B)_Conversational.ipynb (.ipynb)
+2026-01-15 17:02:55,539 - DEBUG -   - lm.md (.md)
+2026-01-15 17:02:55,539 - DEBUG -   - lm.pdf (.pdf)
+2026-01-15 17:02:55,539 - DEBUG -   - logo.svg (.svg)
+2026-01-15 17:02:55,539 - DEBUG -   - MARKETING.pdf (.pdf)
+2026-01-15 17:02:55,539 - DEBUG -   - Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-07-23-161053.png (.png)
+2026-01-15 17:02:55,539 - DEBUG -   - mermaid-diagram-2025-02-18-185146.png (.png)
+2026-01-15 17:02:55,540 - DEBUG -   - mermaid-diagram-2025-02-18-185235.svg (.svg)
+2026-01-15 17:02:55,540 - DEBUG -   - Montserrat_Alternates.zip (.zip)
+2026-01-15 17:02:55,540 - DEBUG -   - mqtt.zip (.zip)
+2026-01-15 17:02:55,540 - DEBUG -   - Office_2016-24_C2R_x64_FR_16.0.18925.20158.ISO (.iso)
+2026-01-15 17:02:55,540 - DEBUG -   - oracle.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - oracle.pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - Page_de_garde_TP_Audit.pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - pdfs.zip (.zip)
+2026-01-15 17:02:55,540 - DEBUG -   - prix.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - QCM.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - QCM.pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - quizz_sc.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - quizz_sc.pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - Rapport_Audit.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - Rapport_Audit.pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - Rapport_Audit[1].pdf (.pdf)
+2026-01-15 17:02:55,540 - DEBUG -   - Resume_SI.md (.md)
+2026-01-15 17:02:55,540 - DEBUG -   - Resume_SI.pdf (.pdf)
+2026-01-15 17:02:55,541 - DEBUG -   - Rogue Company.url (.url)
+2026-01-15 17:02:55,541 - DEBUG -   - Récap.md (.md)
+2026-01-15 17:02:55,541 - DEBUG -   - Résumé cmd docker.txt (.txt)
+2026-01-15 17:02:55,541 - DEBUG -   - Résumé_Introduction_IA.md (.md)
+2026-01-15 17:02:55,541 - DEBUG -   - Résumé_Introduction_IA.pdf (.pdf)
+2026-01-15 17:02:55,541 - DEBUG -   - Sans-titre-2025-07-23-1245.png (.png)
+2026-01-15 17:02:55,541 - DEBUG -   - sc.md (.md)
+2026-01-15 17:02:55,541 - DEBUG -   - sc.pdf (.pdf)
+2026-01-15 17:02:55,541 - DEBUG -   - speech.txt (.txt)
+2026-01-15 17:02:55,541 - DEBUG -   - SPLITGATE Arena Reloaded.url (.url)
+2026-01-15 17:02:55,541 - DEBUG -   - spotify_playlists.zip (.zip)
+2026-01-15 17:02:55,566 - DEBUG -   - TD_IoT-IFRI-2024.pdf (.pdf)
+2026-01-15 17:02:55,566 - DEBUG -   - TermesAI.pdf (.pdf)
+2026-01-15 17:02:55,567 - DEBUG -   - Theme.md (.md)
+2026-01-15 17:02:55,567 - DEBUG - Sending prompt to API (3700 chars)
+2026-01-15 17:02:55,567 - INFO - Calling API with model glm-4.7
+2026-01-15 17:02:55,579 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 17:02:55,580 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 17:02:55,581 - DEBUG - send_request_headers.complete
+2026-01-15 17:02:55,581 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 17:02:55,582 - DEBUG - send_request_body.complete
+2026-01-15 17:02:55,582 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 17:08:59,223 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 16:08:56 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260116000253b812bd97d3fd4786'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 17:08:59,223 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 17:08:59,224 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 17:08:59,225 - DEBUG - receive_response_body.complete
+2026-01-15 17:08:59,225 - DEBUG - response_closed.started
+2026-01-15 17:08:59,225 - DEBUG - response_closed.complete
+2026-01-15 17:08:59,225 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 16:08:56 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260116000253b812bd97d3fd4786'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 17:08:59,225 - DEBUG - request_id: None
+2026-01-15 17:08:59,227 - DEBUG - API response received (1913 chars)
+2026-01-15 17:08:59,227 - INFO - Successfully parsed JSON response
+2026-01-15 17:08:59,227 - INFO - Files in response: 50/50
+2026-01-15 17:08:59,227 - INFO - Batch 2 result: 13 folders
+2026-01-15 17:08:59,227 - INFO - Analyzing batch 3/3 with 21 files
+2026-01-15 17:08:59,229 - DEBUG -   - Titan_One.zip (.zip)
+2026-01-15 17:08:59,229 - DEBUG -   - TP IA.zip (.zip)
+2026-01-15 17:08:59,229 - DEBUG -   - TP M1 2024-2025 Groupe 3.zip (.zip)
+2026-01-15 17:08:59,229 - DEBUG -   - tp-masterun-2025-main.zip (.zip)
+2026-01-15 17:08:59,229 - DEBUG -   - TP_AI.zip (.zip)
+2026-01-15 17:08:59,229 - DEBUG -   - TP_audit.md (.md)
+2026-01-15 17:08:59,229 - DEBUG -   - TP_audit.pdf (.pdf)
+2026-01-15 17:08:59,229 - DEBUG -   - TP_audit1.pdf (.pdf)
+2026-01-15 17:08:59,229 - DEBUG -   - Tp_HA - Copie.md (.md)
+2026-01-15 17:08:59,229 - DEBUG -   - Tp_HA - detailed.pdf (.pdf)
+2026-01-15 17:08:59,230 - DEBUG -   - Tp_HA-short[1].pdf (.pdf)
+2026-01-15 17:08:59,230 - DEBUG -   - Tp_HA.md (.md)
+2026-01-15 17:08:59,230 - DEBUG -   - Tp_HA.pdf (.pdf)
+2026-01-15 17:08:59,230 - DEBUG -   - Travaux Pratiques(Récupération automatique).xlsx (.xlsx)
+2026-01-15 17:08:59,230 - DEBUG -   - Travaux Pratiques.xlsx (.xlsx)
+2026-01-15 17:08:59,230 - DEBUG -   - truck-tires.png (.png)
+2026-01-15 17:08:59,230 - DEBUG -   - universal.apk (.apk)
+2026-01-15 17:08:59,230 - DEBUG -   - Unsolved Case.url (.url)
+2026-01-15 17:08:59,230 - DEBUG -   - WhatsApp Image 2025-07-09 à 20.30.45_1de4fa2d.jpg (.jpg)
+2026-01-15 17:08:59,230 - DEBUG -   - WIN10.PRO.AIO.SUPERLITE+SE+COMPACT.U8.X64.(WPE+).ISO (.iso)
+2026-01-15 17:08:59,230 - DEBUG - Sending prompt to API (3842 chars)
+2026-01-15 17:08:59,230 - INFO - Calling API with model glm-4.7
+2026-01-15 17:08:59,235 - DEBUG - Sending HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions
+2026-01-15 17:08:59,235 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-01-15 17:08:59,236 - DEBUG - send_request_headers.complete
+2026-01-15 17:08:59,236 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-01-15 17:08:59,236 - DEBUG - send_request_body.complete
+2026-01-15 17:08:59,236 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-01-15 17:10:50,534 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx'), (b'Date', b'Thu, 15 Jan 2026 16:10:47 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260116000857f7603e9e7a524f7c'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-01-15 17:10:50,534 - INFO - HTTP Request: POST https://api.z.ai/api/coding/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-15 17:10:50,534 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-01-15 17:10:50,534 - DEBUG - receive_response_body.complete
+2026-01-15 17:10:50,535 - DEBUG - response_closed.started
+2026-01-15 17:10:50,535 - DEBUG - response_closed.complete
+2026-01-15 17:10:50,535 - DEBUG - HTTP Response: POST https://api.z.ai/api/coding/paas/v4/chat/completions "200 OK" Headers([('server', 'nginx'), ('date', 'Thu, 15 Jan 2026 16:10:47 GMT'), ('content-type', 'application/json; charset=UTF-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('vary', 'Accept-Encoding'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('x-log-id', '20260116000857f7603e9e7a524f7c'), ('vary', 'Origin'), ('vary', 'Access-Control-Request-Method'), ('vary', 'Access-Control-Request-Headers'), ('strict-transport-security', 'max-age=31536000; includeSubDomains'), ('content-encoding', 'gzip')])
+2026-01-15 17:10:50,535 - DEBUG - request_id: None
+2026-01-15 17:10:50,536 - DEBUG - API response received (926 chars)
+2026-01-15 17:10:50,536 - INFO - Successfully parsed JSON response
+2026-01-15 17:10:50,536 - INFO - Files in response: 21/21
+2026-01-15 17:10:50,536 - INFO - Batch 3 result: 7 folders
+2026-01-15 17:10:50,537 - INFO - Merging similar folders: 'Data_Science' -> 'Data_Science/Notebooks'
+2026-01-15 17:10:50,538 - INFO - Analysis complete: 18 folders proposed (after merging)
+2026-01-15 17:10:50,914 - DEBUG - close.started
+2026-01-15 17:10:50,915 - DEBUG - close.complete

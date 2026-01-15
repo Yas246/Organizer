@@ -1,0 +1,836 @@
+[
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Archives",
+    "timestamp": "2026-01-15T17:14:57.837475"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\pdfs.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Archives\\pdfs.zip",
+    "timestamp": "2026-01-15T17:14:57.838012"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Desktop.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Archives\\Desktop.zip",
+    "timestamp": "2026-01-15T17:14:57.838012"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\mqtt.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Archives\\mqtt.zip",
+    "timestamp": "2026-01-15T17:14:57.838012"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\bdd.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Archives\\bdd.zip",
+    "timestamp": "2026-01-15T17:14:57.839025"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit",
+    "timestamp": "2026-01-15T17:14:57.839025"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP_audit.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\TP_audit.md",
+    "timestamp": "2026-01-15T17:14:57.839025"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Page_de_garde_TP_Audit.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\Page_de_garde_TP_Audit.pdf",
+    "timestamp": "2026-01-15T17:14:57.840028"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP_audit.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\TP_audit.pdf",
+    "timestamp": "2026-01-15T17:14:57.840028"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Rapport_Audit.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\Rapport_Audit.pdf",
+    "timestamp": "2026-01-15T17:14:57.840028"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Rapport_Audit[1].pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\Rapport_Audit[1].pdf",
+    "timestamp": "2026-01-15T17:14:57.840028"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Rapport_Audit.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\Rapport_Audit.md",
+    "timestamp": "2026-01-15T17:14:57.850557"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP_audit1.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Audit\\TP_audit1.pdf",
+    "timestamp": "2026-01-15T17:14:57.850557"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data",
+    "timestamp": "2026-01-15T17:14:57.851566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\big_data1.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\big_data1.pdf",
+    "timestamp": "2026-01-15T17:14:57.851566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\oracle.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\oracle.md",
+    "timestamp": "2026-01-15T17:14:57.851566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\lm.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\lm.pdf",
+    "timestamp": "2026-01-15T17:14:57.851566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\lm.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\lm.md",
+    "timestamp": "2026-01-15T17:14:57.852566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\big_data+quizz.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\big_data+quizz.pdf",
+    "timestamp": "2026-01-15T17:14:57.852566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\big_data.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\big_data.md",
+    "timestamp": "2026-01-15T17:14:57.852566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\oracle.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Big_Data\\oracle.pdf",
+    "timestamp": "2026-01-15T17:14:57.852566"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps",
+    "timestamp": "2026-01-15T17:14:57.852566"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\DevOps - Master1 - 2024 - 2025.pptx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\DevOps - Master1 - 2024 - 2025.pptx",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Resume_SI.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\Resume_SI.pdf",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\DevOps - Master1 - 2024 - 2025 (1).pptx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\DevOps - Master1 - 2024 - 2025 (1).pptx",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Résumé cmd docker.txt",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\Résumé cmd docker.txt",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Elastic Search.pptx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\Elastic Search.pptx",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Resume_SI.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\DevOps\\Resume_SI.md",
+    "timestamp": "2026-01-15T17:14:57.854072"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\exo1.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\exo1.jpg",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\exo3.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\exo3.jpg",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Travaux Pratiques.xlsx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\Travaux Pratiques.xlsx",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\exo2.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\exo2.jpg",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\tp-masterun-2025-main.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\tp-masterun-2025-main.zip",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\QCM.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\QCM.pdf",
+    "timestamp": "2026-01-15T17:14:57.855080"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\QCM.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\QCM.md",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Theme.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\Theme.md",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Travaux Pratiques(Récupération automatique).xlsx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\Travaux Pratiques(Récupération automatique).xlsx",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\prix.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\prix.md",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP M1 2024-2025 Groupe 3.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Exercices\\TP M1 2024-2025 Groupe 3.zip",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\exo_HA.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\exo_HA.md",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Tp_HA.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\Tp_HA.pdf",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Tp_HA-short[1].pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\Tp_HA-short[1].pdf",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Tp_HA - detailed.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\Tp_HA - detailed.pdf",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ANSWER - CASE STUDY HA_M1 IRT 2425.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\ANSWER - CASE STUDY HA_M1 IRT 2425.pdf",
+    "timestamp": "2026-01-15T17:14:57.856079"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Tp_HA - Copie.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\Tp_HA - Copie.md",
+    "timestamp": "2026-01-15T17:14:57.857584"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Tp_HA.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\Tp_HA.md",
+    "timestamp": "2026-01-15T17:14:57.857584"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\HA.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\HA.pdf",
+    "timestamp": "2026-01-15T17:14:57.857584"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\HA.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\HA\\HA.md",
+    "timestamp": "2026-01-15T17:14:57.857584"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT",
+    "timestamp": "2026-01-15T17:14:57.857584"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\iot.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\iot.pdf",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\Atelier-Intro-IRCSF-IoT-ESGIS-2024 (1).pptx",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\iot1.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\iot1.pdf",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TD_IoT-IFRI-2024.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\TD_IoT-IFRI-2024.pdf",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\iot-td.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\iot-td.pdf",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\iot.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\iot.md",
+    "timestamp": "2026-01-15T17:14:57.858592"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Cours1 -IOT.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\IoT\\Cours1 -IOT.pdf",
+    "timestamp": "2026-01-15T17:14:57.859590"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Marketing",
+    "timestamp": "2026-01-15T17:14:57.859590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Marketing\\EPREUVE DE MARKETING & VENTE DE SOLUTIONS TECHNOLOGIQUE IRT 2023-2024.pdf",
+    "timestamp": "2026-01-15T17:14:57.859590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\MARKETING.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Marketing\\MARKETING.pdf",
+    "timestamp": "2026-01-15T17:14:57.859590"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Support du cours Sécurité du Cloud Computing - M1_IRT_IA_ESGIS.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud\\Support du cours Sécurité du Cloud Computing - M1_IRT_IA_ESGIS.pdf",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\sc.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud\\sc.md",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\sc.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud\\sc.pdf",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\quizz_sc.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud\\quizz_sc.md",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\quizz_sc.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Cours\\Securite_Cloud\\quizz_sc.pdf",
+    "timestamp": "2026-01-15T17:14:57.860590"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ircodefinder_Olimpia Splendid.csv",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets\\ircodefinder_Olimpia Splendid.csv",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ircodefinder_Neon.csv",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets\\ircodefinder_Neon.csv",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\dataset_llama32.json",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets\\dataset_llama32.json",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\dataset_formatter.json",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets\\dataset_formatter.json",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ircodefinder_QURAN LAMP.csv",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Datasets\\ircodefinder_QURAN LAMP.csv",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs",
+    "timestamp": "2026-01-15T17:14:57.861614"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\GlossaireAI.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\GlossaireAI.md",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ia.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\ia.md",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ia2.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\ia2.pdf",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TermesAI.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\TermesAI.pdf",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Résumé_Introduction_IA.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\Résumé_Introduction_IA.pdf",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Résumé_Introduction_IA.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\Résumé_Introduction_IA.md",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\DLwithOpenCV.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\DLwithOpenCV.pdf",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\auxilium_architecture.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\auxilium_architecture.png",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\GlossaireAI.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Docs\\GlossaireAI.pdf",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\elbow.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\elbow.ipynb",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\avis2.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\avis2.ipynb",
+    "timestamp": "2026-01-15T17:14:57.862653"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Llama3_2_(1B_and_3B)_Conversational.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\Llama3_2_(1B_and_3B)_Conversational.ipynb",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP IA.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\TP IA.zip",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Codedutravail.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\Codedutravail.ipynb",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\TP_AI.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\TP_AI.zip",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Codedutravail (1).ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\Codedutravail (1).ipynb",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\avis.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\avis.ipynb",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Finetune.ipynb",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Data_Science\\Notebooks\\Finetune.ipynb",
+    "timestamp": "2026-01-15T17:14:57.864178"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos",
+    "timestamp": "2026-01-15T17:14:57.865215"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\460960136_500760469515737_8100256044446045412_n.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\460960136_500760469515737_8100256044446045412_n.jpg",
+    "timestamp": "2026-01-15T17:14:57.865215"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-07-23-161053.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\Mermaid Chart - Create complex, visual diagrams with text. A smarter way of creating diagrams.-2025-07-23-161053.png",
+    "timestamp": "2026-01-15T17:14:57.865215"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Editor _ Mermaid Chart-2025-06-21-221043.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\Editor _ Mermaid Chart-2025-06-21-221043.png",
+    "timestamp": "2026-01-15T17:14:57.865215"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Elvys.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\Elvys.jpg",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\mermaid-diagram-2025-02-18-185235.svg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\mermaid-diagram-2025-02-18-185235.svg",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\WhatsApp Image 2025-07-09 à 20.30.45_1de4fa2d.jpg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\WhatsApp Image 2025-07-09 à 20.30.45_1de4fa2d.jpg",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\mermaid-diagram-2025-02-18-185146.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\mermaid-diagram-2025-02-18-185146.png",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\truck-tires.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\truck-tires.png",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Sans-titre-2025-07-23-1245.png",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Photos\\Sans-titre-2025-07-23-1245.png",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Videos",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\2025-08-29 16-08-33.mkv",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Videos\\2025-08-29 16-08-33.mkv",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\flemmix - Peacemaker - Saison 2 Streaming.mp4",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Media\\Videos\\flemmix - Peacemaker - Saison 2 Streaming.mp4",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\ETUDE DE CAS .pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\ETUDE DE CAS .pdf",
+    "timestamp": "2026-01-15T17:14:57.866211"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Unsolved Case.url",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Unsolved Case.url",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\classes.py",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\classes.py",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\universal.apk",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\universal.apk",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\index.html",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\index.html",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\WIN10.PRO.AIO.SUPERLITE+SE+COMPACT.U8.X64.(WPE+).ISO",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\WIN10.PRO.AIO.SUPERLITE+SE+COMPACT.U8.X64.(WPE+).ISO",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\audio_1.mp3.txt",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\audio_1.mp3.txt",
+    "timestamp": "2026-01-15T17:14:57.867733"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\instructions.txt",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\instructions.txt",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Titan_One.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Titan_One.zip",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\grille.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\grille.pdf",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Récap.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Récap.md",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\index (2).html",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\index (2).html",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Rogue Company.url",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Rogue Company.url",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\logo.svg",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\logo.svg",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\SPLITGATE Arena Reloaded.url",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\SPLITGATE Arena Reloaded.url",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\audio_2.mp3.txt",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\audio_2.mp3.txt",
+    "timestamp": "2026-01-15T17:14:57.868750"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Office_2016-24_C2R_x64_FR_16.0.18925.20158.ISO",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Office_2016-24_C2R_x64_FR_16.0.18925.20158.ISO",
+    "timestamp": "2026-01-15T17:14:57.869762"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Montserrat_Alternates.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\Montserrat_Alternates.zip",
+    "timestamp": "2026-01-15T17:14:57.869762"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\spotify_playlists.zip",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\spotify_playlists.zip",
+    "timestamp": "2026-01-15T17:14:57.869762"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\grille.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\grille.md",
+    "timestamp": "2026-01-15T17:14:57.869762"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\speech.txt",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Misc\\speech.txt",
+    "timestamp": "2026-01-15T17:14:57.869762"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\Administratif",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Contrat_de_Bail_Commercial[1].pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\Administratif\\Contrat_de_Bail_Commercial[1].pdf",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\Administratif\\Copie AAE avec annexes PACTE CIVIL DE SOLIDARITE GINET_MOMBO_21256959[1].pdf",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\DP+CV.md",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV\\DP+CV.md",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\cv.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV\\cv.pdf",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\devopsresume.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV\\devopsresume.pdf",
+    "timestamp": "2026-01-15T17:14:57.870764"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\THEME2 _ UTILITÉS, CONTENU ET RUBRIQUES D’UNE LETTRE DE MOTIVATION.pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV\\THEME2 _ UTILITÉS, CONTENU ET RUBRIQUES D’UNE LETTRE DE MOTIVATION.pdf",
+    "timestamp": "2026-01-15T17:14:57.872286"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\CV WABI Andyl .pdf",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\CV\\CV WABI Andyl .pdf",
+    "timestamp": "2026-01-15T17:14:57.872286"
+  },
+  {
+    "action": "create_dir",
+    "source": ".",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\Medical",
+    "timestamp": "2026-01-15T17:14:57.872286"
+  },
+  {
+    "action": "move",
+    "source": "C:\\Users\\Administrator\\Desktop\\Dossier Médical sommeil.docx",
+    "destination": "C:\\Users\\Administrator\\Desktop\\Personnel\\Medical\\Dossier Médical sommeil.docx",
+    "timestamp": "2026-01-15T17:14:57.872286"
+  }
+]
